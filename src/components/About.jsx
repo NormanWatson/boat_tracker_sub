@@ -45,7 +45,7 @@ const About = () => {
             </ul>
           </div>
 
-          {/* Card 2 - Why FMAs Matter */}
+          {/* Card 2 - Why FMAs Matrter */}
           <div className="bg-white text-black rounded-lg shadow-lg p-6 text-center -mt-16">
             <img src="/img/FMA.png" alt="Why FMAs Matter" className="w-full h-48 object-cover rounded-lg" />
             <h3 className="text-xl font-semibold mt-4">Why FMAs Matter</h3>
