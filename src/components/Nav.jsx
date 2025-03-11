@@ -22,7 +22,7 @@ function Nav() {
   }, []);
 
   return (
-    <nav className="relative bg-white border-gray-200 dark:bg-red-900">
+    <nav className="fixed top-0 left-0 w-full z-50 bg-white border-gray-200 dark:bg-red-900">
       <div className="max-w-screen-xl flex items-center justify-between mx-auto p-7">
         {/* Logo Section */}
         <Link to="/" className="flex items-center space-x-3">
@@ -45,27 +45,27 @@ function Nav() {
         {/* Drawer Toggle Button */}
         <button
           onClick={() => setIsDrawerOpen(true)}
-          className={`fixed top-6 right-6 p-2 mt-1 bg-white rounded-lg shadow-md transition-transform duration-300 ${
-            isDrawerOpen ? "translate-x-[-100px]" : "translate-x-0"
-          }`}
+          className={`absolute top-5 right-6 p-2 bg-white rounded-lg shadow-md z-[10] transition-transform duration-300 ${
+          isDrawerOpen ? "translate-x-[-100px]" : "translate-x-0"
+          }` }
         >
           <FiMenu className="text-xl text-black" />
         </button>
+
       </div>
+
 
       {/* Backdrop (Click outside to close drawer) */}
       <div
-        className={`fixed inset-0 z-[9998] bg-black bg-opacity-10 transition-opacity ${
-          isDrawerOpen ? "opacity-50 visible" : "opacity-0 invisible"
-        }`}
+        className={`fixed inset-0 z-[9998] bg-black bg-opacity-10 transition-opacity ${isDrawerOpen ? "opacity-50 visible" : "opacity-0 invisible"
+          }`}
         onClick={() => setIsDrawerOpen(false)}
       ></div>
 
       {/* Right-Side Drawer */}
       <div
-        className={`fixed top-0 right-0 w-64 h-full bg-white shadow-lg z-[9999] flex flex-col transition-transform duration-300 ${
-          isDrawerOpen ? "translate-x-0" : "translate-x-full"
-        }`}
+        className={`fixed top-0 right-0 w-64 h-full bg-white shadow-lg z-[9999] flex flex-col transition-transform duration-300 ${isDrawerOpen ? "translate-x-0" : "translate-x-full"
+          }`}
       >
         {/* Drawer Header */}
         <div className="flex justify-between items-center p-6 pt-7 bg-red-800 border-none">
